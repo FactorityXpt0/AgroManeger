@@ -1,30 +1,34 @@
 <?php
-abstract class Entity{
-    public string $id{
-        set(string $value_id){
+
+// Базовый абстрактный класс для всех сущностей
+abstract class Entity
+{
+    // Уникальный идентификатор с очисткой пробелов и проверкой на пустоту
+    public string $id {
+        set(string $value_id) {
             $trimmed = trim($value_id);
-            if ($trimmed === ''){
-                throw new \InvalidArgumentException(
-                    "ID не может быть пустым");
+            if ($trimmed === '') {
+                throw new \InvalidArgumentException("ID не может быть пустым");
             }
             $this->id = $trimmed;
         }
-    }//
+    }
 
-       public string $name{
-        set(string $value_name){
+    // Имя сущности с очисткой пробелов и проверкой на пустоту
+    public string $name {
+        set(string $value_name) {
             $trimmed = trim($value_name);
-            if ($trimmed === ''){
-                throw new \InvalidArgumentException(
-                    "Поле Name не может быть пустым");
+            if ($trimmed === '') {
+                throw new \InvalidArgumentException("Поле Name не может быть пустым");
             }
             $this->name = $trimmed;
         }
     }
 
-    public function __construct(string $id, string $name) {
+    // Конструктор задаёт ID и имя через сеттеры выше
+    public function __construct(string $id, string $name)
+    {
         $this->id = $id;
         $this->name = $name;
     }
-
 }
