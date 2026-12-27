@@ -9,13 +9,12 @@ abstract class Transport extends \Physical
     public private(set) float $fuel = 0.0 {
         set(float $value_fuel) {
             if ($value_fuel < 0.0) {
-                throw new \InvalidArgumentException('Объём топлива не может быть отрицательным.');
+                throw new \InvalidArgumentException('Объём топлива не может быть отрицательным');
             }
 
             $this->fuel = max(0.0, min(100.0, $value_fuel));
         }
     }
-
     public function getPercentage(): float
     {
         return $this->fuel;
@@ -24,7 +23,7 @@ abstract class Transport extends \Physical
     public function refuel(float $amount): static
     {
         if ($amount < 0.0) {
-            throw new \InvalidArgumentException('Количество топлива для заправки не может быть отрицательным.');
+            throw new \InvalidArgumentException('Количество топлива для заправки не может быть отрицательным');
         }
 
         $this->fuel = $this->fuel + $amount;

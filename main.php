@@ -10,4 +10,4 @@ spl_autoload_register(function ($class) {
 }, true, false);
 
 $Boris = new Dog("1", "Кирюша", 80.025);
-$Meme = new Sheep("1", "Бээээээ", 70.890);
+$Meme = new Sheep("1", "Бэээээ", 70.890);

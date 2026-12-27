@@ -12,12 +12,6 @@ abstract class Transport extends Entity{
            $this->fuel = max(0.0,min(100.0,$value_fuel));
         }
     }
-
-
-    public function getPercentage(): float {
-        return $this->fuel; 
-    }
-
     public function refuel(float $amount): static
     {
 
@@ -26,5 +20,9 @@ abstract class Transport extends Entity{
         }
         $this -> fuel = $this -> fuel + $amount;
         return  $this;
+    }
+
+  public function getPercentage(): float {
+        return $this->fuel; 
     }
 }

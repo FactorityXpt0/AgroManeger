@@ -30,8 +30,5 @@ abstract class Physical extends Entity
     }
 
     public function __construct(string $id, string $name,float $wear = 0.0)
-    {
-        parent::__construct($id, $name);
-        $this->wear = $wear;
-    }
+    { parent::__construct($id, $name); $this->wear = $wear; }
  }

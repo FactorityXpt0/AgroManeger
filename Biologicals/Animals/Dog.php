@@ -9,7 +9,7 @@ class Dog extends Animal
     {
         parent::__construct($name,$weight,$age);
     }
-    public function move():string {return "{$this->name} runs fast.";}
-    public function sound():string {return "{$this->name} bark.";}
-    public function purpose():string {return "{$this->name} to herd sheep.";}
+    public function move():string {return "{$this->name} runs fast";}
+    public function sound():string {return "{$this->name} bark";}
+    public function purpose():string {return "{$this->name} to herd shee";}
 }
